@@ -1,6 +1,6 @@
-# NovaFonts Icons for PHP & Laravel
+# novafonts/icons
 
-**1,400+ crisp, optically balanced 24×24 MIT-licensed vector icons** from [NovaFonts](https://novafonts.com).
+**2,000+ (2,023) crisp, optically balanced 24×24 MIT-licensed vector icons** for PHP & Laravel Blade from [NovaFonts](https://novafonts.com).
 
 ## Installation
 
@@ -20,8 +20,15 @@ echo Icons::svg('wallet');
 echo Icons::svg('rocket-launch', 32, 'w-8 h-8 text-indigo-600', 'currentColor', 1.75);
 ```
 
-## Explore All 228,456+ Icons & Tools
-- **Web Explorer (72 Styles):** https://novafonts.com
-- **Sub-1KB Custom CSS Subset Builder:** https://novafonts.com
-- **48 CSS Animations & Lottie Studio:** https://novafonts.com
-- **Official Figma Plugin:** https://figma.com
+## Explore the Full NovaFonts Ecosystem
+- **Web Explorer (279,792+ Icons across 72 Styles):** https://novafonts.com
+- **Sub-1KB Custom CSS Subset Builder:** https://novafonts.com/builder
+- **48 CSS Animations & Lottie (.json) Studio:** https://novafonts.com/animations
+- **Official Figma & FigJam Plugin:** https://https://figma.com/community/plugin/1710359686163739268
+- **Documentation:** https://novafonts.com/docs
+
+## Official Packages (2,000+ Free MIT Icons)
+- **npm (Node / React / Vue / TS):** `npm install @novafonts/icons` (https://https://npmjs.com/package/@novafonts/icons)
+- **Composer (PHP / Laravel):** `composer require novafonts/icons` (https://packagist.org/packages/novafonts/icons)
+- **PyPI (Python / Django / FastAPI):** `pip install novafonts` (https://pypi.org/project/novafonts/)
+- **GitHub Repository:** https://github.com/novafonts/novafonts-icons-php

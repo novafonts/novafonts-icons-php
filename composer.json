@@ -1,9 +1,15 @@
 {
   "name": "novafonts/icons",
-  "description": "1,400+ crisp 24x24 MIT SVG icons & Web Font kit for PHP & Laravel Blade",
+  "description": "2,000+ crisp 24x24 MIT-licensed vector icons & Web Font kit for PHP & Laravel Blade",
   "type": "library",
   "license": "MIT",
   "homepage": "https://novafonts.com",
-  "autoload": { "psr-4": { "NovaFonts\\": "src/" } },
-  "require": { "php": ">=8.0" }
+  "autoload": {
+    "psr-4": {
+      "NovaFonts\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  }
 }
